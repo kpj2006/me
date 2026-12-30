@@ -14,12 +14,23 @@ LLMs for software engineering, AI coding agents, semantic clustering, RAG, small
 | ✅ | Skill Updater | Author | NLP pipeline (BERTopic) that turns community discussions into documentation updates. |
 | ✅ | [AI Agent Skills](https://github.com/AOSSIE-Org/Skills) | Author | Organization-wide agent instructions and contribution policies to reduce low-quality AI PRs, with AI-disclosure rules. Works with Claude Code, Cursor and GitHub Copilot. |
 
-## Merged pull requests (34)
+## Merged pull requests (46)
 
 _Updated automatically every week from GitHub._
 
-<details><summary><b>AOSSIE-Org/SkillBot</b> — 13 merged</summary>
+<details><summary><b>AOSSIE-Org/SkillBot</b> — 24 merged</summary>
 
+- 2026-12-30 · [docs: say what SkillBot is, so search and AI tools describe it right](https://github.com/AOSSIE-Org/SkillBot/pull/139)
+- 2026-12-30 · [feat: SkillBot for Linux](https://github.com/AOSSIE-Org/SkillBot/pull/136)
+- 2026-12-26 · [Write the website for open-source maintainers](https://github.com/AOSSIE-Org/SkillBot/pull/100)
+- 2026-12-26 · [Add SkillBot's website](https://github.com/AOSSIE-Org/SkillBot/pull/99)
+- 2026-12-26 · [Show the security checks in the README, and make the CodeQL scan run](https://github.com/AOSSIE-Org/SkillBot/pull/98)
+- 2026-12-25 · [docs: a README that shows what SkillBot does](https://github.com/AOSSIE-Org/SkillBot/pull/97)
+- 2026-12-25 · [feat: the Store's identity for SkillBot](https://github.com/AOSSIE-Org/SkillBot/pull/96)
+- 2026-12-25 · [feat: a package for the Microsoft Store](https://github.com/AOSSIE-Org/SkillBot/pull/95)
+- 2026-12-25 · [feat: confirm the computer when connecting, cancel one app, and a README for communities](https://github.com/AOSSIE-Org/SkillBot/pull/94)
+- 2026-12-25 · [feat!: make the desktop app the main version](https://github.com/AOSSIE-Org/SkillBot/pull/93)
+- 2026-12-25 · [fix: queue questions on disk so none are missed](https://github.com/AOSSIE-Org/SkillBot/pull/90)
 - 2026-11-16 · [docs: add a privacy policy](https://github.com/AOSSIE-Org/SkillBot/pull/69)
 - 2026-10-31 · [Remove AOSSIE-only files from the template; link the AOSSIE example](https://github.com/AOSSIE-Org/SkillBot/pull/53)
 - 2026-10-31 · [Make Skill Bot a template any organization can use](https://github.com/AOSSIE-Org/SkillBot/pull/52)
@@ -51,8 +62,9 @@ _Updated automatically every week from GitHub._
 - 2026-06-11 · [feat: Implement semantic clustering and analysis for PRs](https://github.com/AOSSIE-Org/PullRequestDashboard/pull/4)
 
 </details>
-<details><summary><b>AOSSIE-Org/Skills</b> — 9 merged</summary>
+<details><summary><b>AOSSIE-Org/Skills</b> — 10 merged</summary>
 
+- 2026-12-30 · [docs: rename gap_log.json to gap_log.jsonl](https://github.com/AOSSIE-Org/Skills/pull/17)
 - 2026-10-21 · [ci: add anti-slop PR workflow](https://github.com/AOSSIE-Org/Skills/pull/12)
 - 2026-10-19 · [docs: note that Template-Repo skills branch already wires in these skills](https://github.com/AOSSIE-Org/Skills/pull/11)
 - 2026-10-19 · [docs: refocus README on org-wide skills](https://github.com/AOSSIE-Org/Skills/pull/10)

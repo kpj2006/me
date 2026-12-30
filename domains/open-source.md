@@ -10,12 +10,39 @@ Maintaining AOSSIE projects since Feb 2025.
 |---|---|---|---|
 | ✅ | [SocialShareButton](https://github.com/AOSSIE-Org/SocialShareButton) | Maintainer | Features, fixes, PR review and issue triage. |
 
-## Merged pull requests (44)
+## Merged pull requests (73)
 
 _Updated automatically every week from GitHub._
 
-<details><summary><b>AOSSIE-Org/SocialShareButton</b> — 15 merged</summary>
+<details><summary><b>AOSSIE-Org/SocialShareButton</b> — 42 merged</summary>
 
+- 2026-12-30 · [ci: keep the draft release up to date with Release Drafter](https://github.com/AOSSIE-Org/SocialShareButton/pull/319)
+- 2026-12-30 · [feat: add a message option and drop the promotional share text](https://github.com/AOSSIE-Org/SocialShareButton/pull/318)
+- 2026-12-30 · [docs: document share(), copyLink() and three other public members](https://github.com/AOSSIE-Org/SocialShareButton/pull/317)
+- 2026-12-30 · [docs: lead the README with the preview dialog](https://github.com/AOSSIE-Org/SocialShareButton/pull/315)
+- 2026-12-30 · [docs: rewrite the roadmap for public users](https://github.com/AOSSIE-Org/SocialShareButton/pull/314)
+- 2026-12-30 · [feat(website): show the real share dialog in the share image](https://github.com/AOSSIE-Org/SocialShareButton/pull/311)
+- 2026-12-30 · [test: check the message in the WhatsApp share link](https://github.com/AOSSIE-Org/SocialShareButton/pull/310)
+- 2026-12-30 · [ci: do not copy labels from a PR that the description mentions](https://github.com/AOSSIE-Org/SocialShareButton/pull/309)
+- 2026-12-30 · [chore: change the license from GPL-3.0 to MIT](https://github.com/AOSSIE-Org/SocialShareButton/pull/308)
+- 2026-12-30 · [docs: bring the roadmap's current state up to date](https://github.com/AOSSIE-Org/SocialShareButton/pull/307)
+- 2026-12-30 · [ci: move CodeRabbit's general review instructions to a valid key](https://github.com/AOSSIE-Org/SocialShareButton/pull/306)
+- 2026-12-30 · [docs: fix wrong options and imports in the integration prompt](https://github.com/AOSSIE-Org/SocialShareButton/pull/305)
+- 2026-12-30 · [fix(website): remove the version from the share image](https://github.com/AOSSIE-Org/SocialShareButton/pull/304)
+- 2026-12-30 · [feat: add a shadcn registry item and Context7 config](https://github.com/AOSSIE-Org/SocialShareButton/pull/303)
+- 2026-12-30 · [test: fix the package entry point test on Windows](https://github.com/AOSSIE-Org/SocialShareButton/pull/302)
+- 2026-12-30 · [chore(deps): bump next from 16.4.3 to 16.5.3 in /landing-page](https://github.com/AOSSIE-Org/SocialShareButton/pull/300)
+- 2026-12-30 · [feat: add a preview share dialog](https://github.com/AOSSIE-Org/SocialShareButton/pull/299)
+- 2026-12-30 · [docs: say that Facebook may not show the shared quote](https://github.com/AOSSIE-Org/SocialShareButton/pull/298)
+- 2026-12-30 · [ci: limit the stale workflow to PRs and add a Keep Open label](https://github.com/AOSSIE-Org/SocialShareButton/pull/297)
+- 2026-12-30 · [docs: rewrite the README as a product page](https://github.com/AOSSIE-Org/SocialShareButton/pull/296)
+- 2026-12-30 · [chore: pause syncing files from the template](https://github.com/AOSSIE-Org/SocialShareButton/pull/295)
+- 2026-12-30 · [chore: release 1.2.0](https://github.com/AOSSIE-Org/SocialShareButton/pull/294)
+- 2026-12-30 · [ci: run the PR label workflows without pull_request_target](https://github.com/AOSSIE-Org/SocialShareButton/pull/293)
+- 2026-12-30 · [ci: fix the Lighthouse badge push on main](https://github.com/AOSSIE-Org/SocialShareButton/pull/292)
+- 2026-12-30 · [ci: fix npm staged publish in the release workflow](https://github.com/AOSSIE-Org/SocialShareButton/pull/291)
+- 2026-12-30 · [ci: group React updates in Dependabot](https://github.com/AOSSIE-Org/SocialShareButton/pull/278)
+- 2026-12-30 · [docs: add contributor guides for architecture, setup, testing and releases](https://github.com/AOSSIE-Org/SocialShareButton/pull/277)
 - 2026-08-13 · [.](https://github.com/AOSSIE-Org/SocialShareButton/pull/230)
 - 2026-07-23 · [Fix Next.js build failure caused by malformed JSX in `Footer.tsx`](https://github.com/AOSSIE-Org/SocialShareButton/pull/197)
 - 2026-07-19 · [Updated all occurrences of v1.0.3 to v1.0.4 across all framework CDN …](https://github.com/AOSSIE-Org/SocialShareButton/pull/194)
@@ -61,6 +88,12 @@ _Updated automatically every week from GitHub._
 - 2025-10-07 · [Update integration test for Ethereum mainnet](https://github.com/Elnaril/uniswap-universal-router-decoder/pull/121)
 - 2025-10-07 · [ Refactor integration tests to use Anvil instead of Ganache using eth](https://github.com/Elnaril/uniswap-universal-router-decoder/pull/120)
 - 2025-10-04 · [Replace ganache with anvil using ur address from base chain](https://github.com/Elnaril/uniswap-universal-router-decoder/pull/119)
+
+</details>
+<details><summary><b>Earthagrawal/LuxorFashion</b> — 2 merged</summary>
+
+- 2026-12-06 · [Luxor agentic commerce app (ENSv2 agents, Bloxchain treasury, Hedera x402)](https://github.com/Earthagrawal/LuxorFashion/pull/2)
+- 2026-12-05 · [Switch to Gemini, add demo Neo4j catalog, fix inventory and price-drop flows](https://github.com/Earthagrawal/LuxorFashion/pull/1)
 
 </details>
 <details><summary><b>AOSSIE-Org/.github</b> — 2 merged</summary>
