@@ -1,5 +1,251 @@
 [
  {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: keep the draft release up to date with Release Drafter",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/319",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "feat: add a message option and drop the promotional share text",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/318",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: document share(), copyLink() and three other public members",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/317",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: lead the README with the preview dialog",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/315",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: rewrite the roadmap for public users",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/314",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "feat(website): show the real share dialog in the share image",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/311",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "test: check the message in the WhatsApp share link",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/310",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: do not copy labels from a PR that the description mentions",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/309",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "chore: change the license from GPL-3.0 to MIT",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/308",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: bring the roadmap's current state up to date",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/307",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: move CodeRabbit's general review instructions to a valid key",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/306",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: fix wrong options and imports in the integration prompt",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/305",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "fix(website): remove the version from the share image",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/304",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "feat: add a shadcn registry item and Context7 config",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/303",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "test: fix the package entry point test on Windows",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/302",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "docs: say what SkillBot is, so search and AI tools describe it right",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/139",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/Skills",
+  "title": "docs: rename gap_log.json to gap_log.jsonl",
+  "url": "https://github.com/AOSSIE-Org/Skills/pull/17",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "chore(deps): bump next from 16.4.3 to 16.5.3 in /landing-page",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/300",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "feat: add a preview share dialog",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/299",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "feat: SkillBot for Linux",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/136",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: say that Facebook may not show the shared quote",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/298",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: limit the stale workflow to PRs and add a Keep Open label",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/297",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: rewrite the README as a product page",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/296",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "chore: pause syncing files from the template",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/295",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "chore: release 1.2.0",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/294",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: run the PR label workflows without pull_request_target",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/293",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: fix the Lighthouse badge push on main",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/292",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: fix npm staged publish in the release workflow",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/291",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "ci: group React updates in Dependabot",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/278",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SocialShareButton",
+  "title": "docs: add contributor guides for architecture, setup, testing and releases",
+  "url": "https://github.com/AOSSIE-Org/SocialShareButton/pull/277",
+  "merged": "2026-12-30"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "Write the website for open-source maintainers",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/100",
+  "merged": "2026-12-26"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "Add SkillBot's website",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/99",
+  "merged": "2026-12-26"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "Show the security checks in the README, and make the CodeQL scan run",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/98",
+  "merged": "2026-12-26"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "docs: a README that shows what SkillBot does",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/97",
+  "merged": "2026-12-25"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "feat: the Store's identity for SkillBot",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/96",
+  "merged": "2026-12-25"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "feat: a package for the Microsoft Store",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/95",
+  "merged": "2026-12-25"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "feat: confirm the computer when connecting, cancel one app, and a README for communities",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/94",
+  "merged": "2026-12-25"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "feat!: make the desktop app the main version",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/93",
+  "merged": "2026-12-25"
+ },
+ {
+  "repo": "AOSSIE-Org/SkillBot",
+  "title": "fix: queue questions on disk so none are missed",
+  "url": "https://github.com/AOSSIE-Org/SkillBot/pull/90",
+  "merged": "2026-12-25"
+ },
+ {
+  "repo": "Earthagrawal/LuxorFashion",
+  "title": "Luxor agentic commerce app (ENSv2 agents, Bloxchain treasury, Hedera x402)",
+  "url": "https://github.com/Earthagrawal/LuxorFashion/pull/2",
+  "merged": "2026-12-06"
+ },
+ {
+  "repo": "Earthagrawal/LuxorFashion",
+  "title": "Switch to Gemini, add demo Neo4j catalog, fix inventory and price-drop flows",
+  "url": "https://github.com/Earthagrawal/LuxorFashion/pull/1",
+  "merged": "2026-12-05"
+ },
+ {
   "repo": "AOSSIE-Org/SkillBot",
   "title": "docs: add a privacy policy",
   "url": "https://github.com/AOSSIE-Org/SkillBot/pull/69",
