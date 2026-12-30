@@ -1,6 +1,7 @@
 const yt = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 
 export const TALKS = [
+  { date: 'Dec 2026', role: 'Speaker', img: 'https://i.ytimg.com/vi/C4Zm6KbHbF4/hqdefault.jpg', title: 'Psychology of Open Source: How Contributors & Maintainers Communicate', text: 'How contributors and maintainers think, and how to ask questions and communicate well in open-source communities.', links: [{ label: 'Watch', url: yt('C4Zm6KbHbF4') }] },
   { date: 'Oct 2026', role: 'Organizer', img: 'assets/fetchathon/hall.jpg', title: 'Fetch-A-Thon 3.0 — Jaipur campus round', text: 'National AI-agent hackathon with Fetch.ai Innovation Lab, hosted by Cybros at LNMIIT. ₹1,00,000 prize pool.', links: [{ label: 'Recap post', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7520479036943384577/' }] },
   { date: 'Sep 2026', role: 'Organizer', img: 'https://i.ytimg.com/vi/oZPpCTzGrgw/hqdefault.jpg', title: 'Exploring Autonomous AI with Fetch.ai', text: 'Session on AI agents, autonomous systems and decentralized AI for LNMIIT students.', links: [{ label: 'Watch', url: yt('oZPpCTzGrgw') }] },
   { date: 'Sep 2026', role: 'Speaker', img: 'https://i.ytimg.com/vi/1f1UBNwXgM0/hqdefault.jpg', title: 'Cybros OSDC intro', text: 'Introducing the open-source club at LNMIIT, with Sushmit Sharma.', links: [{ label: 'Watch', url: yt('1f1UBNwXgM0') }] },
